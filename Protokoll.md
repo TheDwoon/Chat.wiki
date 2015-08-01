@@ -18,7 +18,7 @@
 |:--:|:---------:|:----:|
 | 10 | `<user> <nick> <password>` | AUTH |
 | 11 | `<nick>` | RENAME |
-| -- | `<conversation> <text> | NOTIFICATION |
+| -- | `<conversation> <text>` | NOTIFICATION |
 | -- | `<conversation> <image>` | IMAGE |
 | -- | `<conversation> <data>` | FILE |
 | -- | `<conversation> <text>` | MESSAGE |
