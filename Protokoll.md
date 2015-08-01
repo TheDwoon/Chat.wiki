@@ -28,7 +28,7 @@
 | ID | Arguments | Name |
 |:--:|:---------:|:----:|
 | -- | `<conversation> <conversation_name>` | CONVERSATION_JOIN |
-| -- | `<conversation>` | CONVERSATION_PART |
+| -- | `<conversation> <nick>` | CONVERSATION_PART |
 | -- | `<conversation> <text>` | NOTIFICATION |
 | -- | `<conversation> <nick> <image>` | IMAGE |
 | -- | `<conversation> <nick> <data>` | FILE |
