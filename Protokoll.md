@@ -18,6 +18,7 @@
 |:--:|:---------:|:----:|
 | 10 | `<user> <nick> <password>` | AUTH |
 | 11 | `<nick>` | RENAME |
+| -- | `<conversation> <text> | NOTIFICATION |
 | -- | `<conversation> <image>` | IMAGE |
 | -- | `<conversation> <data>` | FILE |
 | -- | `<conversation> <text>` | MESSAGE |
@@ -27,6 +28,7 @@
 | ID | Arguments | Name |
 |:--:|:---------:|:----:|
 | -- | `<conversation> <conversation_name>` | CONVERSATION_JOIN |
+| -- | `<conversation>` | CONVERSATION_PART |
 | -- | `<conversation> <text>` | NOTIFICATION |
 | -- | `<conversation> <nick> <image>` | IMAGE |
 | -- | `<conversation> <nick> <data>` | FILE |
