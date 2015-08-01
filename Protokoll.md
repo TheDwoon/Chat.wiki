@@ -3,25 +3,32 @@
  * `<nick>`:**String** Angezeigter Name.
  * `<password>`:**String** Das Passwort für den *user*.
  * `<conversation>`:**String** Eindeutiger Bezeichner für die Konversation.
+ * `<conversation_name>`:**String** Angezeigter Name.
 
+### Client <-> Server
+
+| ID | Arguments | Name |
+|:--:|:---------:|:----:|
+| 1 | `<timestamp>` | PING |
+| 2 | `<timestamp>` | PONG |
 
 ### Client -> Server
 
 | ID | Arguments | Name |
-| :-: |:--------:|:-----:|
-| 1 | `<user> <nick> <password>` | AUTH |
-| 2 | `<nick>` | RENAME | 
-| 10 | `<conversation> <image>` | IMAGE |
-| 11 | `<conversation> <data>` | FILE |
-| 12 | `<conversation> <text>` | MESSAGE |
+|:--:|:---------:|:----:|
+| 10 | `<user> <nick> <password>` | AUTH |
+| 11 | `<nick>` | RENAME |
+| -- | `<conversation> <image>` | IMAGE |
+| -- | `<conversation> <data>` | FILE |
+| -- | `<conversation> <text>` | MESSAGE |
 
-
-### Server -> Client
+### Client <- Server
 
 | ID | Arguments | Name |
-| :-: |:--------:|:-----:|
-| 13 | `<conversation> <text>` | NOTIFICATION |
-| 20 | `<conversation> <nick> <image>` | IMAGE |
-| 21 | `<conversation> <nick> <data>` | FILE |
-| 22 | `<conversation> <nick> <text>`| MESSAGE |
+|:--:|:---------:|:----:|
+| -- | `<conversation> <conversation_name>` | CONVERSATION_JOIN |
+| -- | `<conversation> <text>` | NOTIFICATION |
+| -- | `<conversation> <nick> <image>` | IMAGE |
+| -- | `<conversation> <nick> <data>` | FILE |
+| -- | `<conversation> <nick> <text>`| MESSAGE |
 
