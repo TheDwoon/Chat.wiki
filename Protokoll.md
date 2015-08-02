@@ -14,11 +14,12 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 
 | Parameter | Typ | Beschreibung |
 |:--------- |:---:|:-------------|
-| `<user>` | String | Eindeutiger Name |
-| `<nick>` | String | Angezeigter Name |
+| `<user>` | String | Eindeutiger Name. |
+| `<nick>` | String | Angezeigter Name. |
 | `<password>` | String | Das Passwort |
-| `<conversation>` | String | Eindeutiger Bezeichner für die Konversation |
-| `<conversation_name>` | String | Angezeigter Name |
+| `<conversation>` | String | Eindeutiger Bezeichner für die Konversation. |
+| `<conversation_name>` | String | Angezeigter Name. |
+| `<image>` | `<int> <int> <int[]>` | Zuerst wird die Breite, dann die Höhe übertragen. Das Int-Array enthält die RGB Werte Zeilenweise. |
 
 *Parameter in [] sind optional und können weggelassen werden.*
 
