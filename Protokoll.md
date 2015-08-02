@@ -11,9 +11,12 @@ Der Chat verwendet ein binäres Protokoll, um die Daten so effizient wie möglic
 Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird verwenden um die ausführende Einheit für das Paket zu ermitteln.
 
 ### Tokens
+
+Tokens in [] sind optional und können weggelassen werden.
+
  * `<user>`:**String** Eindeutiger Name.
  * `<nick>`:**String** Angezeigter Name.
- * `<password>`:**String** Das Passwort für den *user*.
+ * `<password>`:**String** Das Passwort.
  * `<conversation>`:**String** Eindeutiger Bezeichner für die Konversation.
  * `<conversation_name>`:**String** Angezeigter Name.
 
@@ -30,7 +33,11 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 |:--:|:---------:|:----:|
 | 10 | `<user> <nick> <password>` | AUTH |
 | 11 | `<nick>` | RENAME |
-| -- | `<conversation> <text>` | NOTIFICATION |
+| -- |  | REQ_CONVERSATIONS |
+| -- | `<conversation> [<password>]` | JOIN |
+| -- | `<conversation> <conversation_name> [<password>]` | CREATE |
+| -- | `<conversation> <user>` | INVITE |
+| -- | `<conversation> <text>` | ACTION |
 | -- | `<conversation> <image>` | IMAGE |
 | -- | `<conversation> <data>` | FILE |
 | -- | `<conversation> <text>` | MESSAGE |
@@ -39,9 +46,12 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 
 | ID | Arguments | Name |
 |:--:|:---------:|:----:|
-| -- | `<conversation> <conversation_name>` | CONVERSATION_JOIN |
-| -- | `<conversation> <nick>` | CONVERSATION_PART |
+| -- | `<user> <nick>` | RENAME |
+| -- | `<conversation> <conversation_name>` | CONVERSATION_PUBLISH |
+| -- | `<conversation> <user> <nick>` | CONVERSATION_JOIN |
+| -- | `<conversation> <user> <nick>` | CONVERSATION_PART |
 | -- | `<conversation> <text>` | NOTIFICATION |
-| -- | `<conversation> <nick> <image>` | IMAGE |
-| -- | `<conversation> <nick> <data>` | FILE |
-| -- | `<conversation> <nick> <text>`| MESSAGE |
+| -- | `<conversation> <user> <nick> <text>` | ACTION |
+| -- | `<conversation> <user> <nick> <image>` | IMAGE |
+| -- | `<conversation> <user> <nick> <data>` | FILE |
+| -- | `<conversation> <user> <nick> <text>`| MESSAGE |
