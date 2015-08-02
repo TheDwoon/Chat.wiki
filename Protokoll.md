@@ -1,6 +1,6 @@
 ### Allgemein
 
-Der Chat verwendet ein binäres Protokoll, um die Daten so effizient wie möglich zu übertragen. Ein Paket besteht hierbei aus einer ID (int32), einer Länge (int32) und den binären Daten (byte[]). Zuerst wird die ID empfangen, anschließend die Länge der binären Daten. Die Länge beinhaltet somit **nicht** die vorangestellte ID, sonder gibt nur die Größe des Byte-Arrays an. 
+Der Chat verwendet ein binäres Protokoll, um die Daten so effizient wie möglich zu übertragen. Ein Paket besteht hierbei aus einer ID (int32), einer Länge (int32) und den binären Daten (byte[]). Zuerst wird die ID empfangen, anschließend die Länge der binären Daten. Die Länge beinhaltet somit **nicht** die vorangestellte ID, sondern gibt nur die Größe des Byte-Arrays an. 
 
 ```
 ----------------------------------------------------
