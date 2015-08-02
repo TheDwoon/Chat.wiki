@@ -8,7 +8,7 @@ Der Chat verwendet ein binäres Protokoll, um die Daten so effizient wie möglic
 ----------------------------------------------------
 ```
 
-Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird verwenden um die ausführende Einheit für das Paket zu ermitteln.
+Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird verwendet um die ausführende Einheit für das Paket zu ermitteln.
 
 ### Tokens
 
@@ -36,6 +36,7 @@ Tokens in [] sind optional und können weggelassen werden.
 | -- |  | REQ_CONVERSATIONS |
 | -- | `<conversation> [<password>]` | JOIN |
 | -- | `<conversation> <conversation_name> [<password>]` | CREATE |
+| -- | `<conversation>` | DELETE |
 | -- | `<conversation> <user>` | INVITE |
 | -- | `<conversation> <text>` | ACTION |
 | -- | `<conversation> <image>` | IMAGE |
