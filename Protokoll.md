@@ -10,9 +10,9 @@ Der Chat verwendet ein binäres Protokoll, um die Daten so effizient wie möglic
 
 Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird verwendet um die ausführende Einheit für das Paket zu ermitteln.
 
-### Tokens
+### Parameter 
 
-Tokens in [] sind optional und können weggelassen werden.
+Parameter in [] sind optional und können weggelassen werden.
 
  * `<user>`:**String** Eindeutiger Name.
  * `<nick>`:**String** Angezeigter Name.
@@ -22,14 +22,14 @@ Tokens in [] sind optional und können weggelassen werden.
 
 ### Client <-> Server
 
-| ID | Arguments | Name |
+| ID | Parameter | Name |
 |:--:|:---------:|:----:|
 | 1 | `<timestamp>` | PING |
 | 2 | `<timestamp>` | PONG |
 
 ### Client --> Server
 
-| ID | Arguments | Name |
+| ID | Parameter | Name |
 |:--:|:---------:|:----:|
 | 10 | `<user> <nick> <password>` | AUTH |
 | 11 | `<nick>` | RENAME |
@@ -45,7 +45,7 @@ Tokens in [] sind optional und können weggelassen werden.
 
 ### Client <-- Server
 
-| ID | Arguments | Name |
+| ID | Parameter | Name |
 |:--:|:---------:|:----:|
 | -- | `<user> <nick>` | RENAME |
 | -- | `<conversation> <conversation_name>` | CONVERSATION_PUBLISH |
