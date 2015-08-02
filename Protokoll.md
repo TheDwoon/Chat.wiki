@@ -12,13 +12,15 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 
 ### Parameter 
 
-Parameter in [] sind optional und können weggelassen werden.
+| Parameter | Typ | Beschreibung |
+|:--------- |:---:|:-------------|
+| `<user>` | String | Eindeutiger Name |
+| `<nick>` | String | Angezeigter Name |
+| `<password>` | String | Das Passwort |
+| `<conversation>` | String | Eindeutiger Bezeichner für die Konversation |
+| `<conversation_name>` | String | Angezeigter Name |
 
- * `<user>`:**String** Eindeutiger Name.
- * `<nick>`:**String** Angezeigter Name.
- * `<password>`:**String** Das Passwort.
- * `<conversation>`:**String** Eindeutiger Bezeichner für die Konversation.
- * `<conversation_name>`:**String** Angezeigter Name.
+*Parameter in [] sind optional und können weggelassen werden.*
 
 ### Client <-> Server
 
