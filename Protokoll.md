@@ -19,7 +19,7 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 | `<password>` | String | Das Passwort |
 | `<conversation>` | String | Eindeutiger Bezeichner für die Konversation. |
 | `<conversation_name>` | String | Angezeigter Name. |
-| `<image>` | `<int> <int> <int[]>` | Zuerst wird die Breite, dann die Höhe übertragen. Das Int-Array enthält die RGB Werte Zeilenweise. |
+| `<image>` | `<int> <int> <int[]>` | Zuerst wird die Breite, dann die Höhe übertragen. Das Int-Array enthält die RGB Werte zeilenweise. |
 
 *Parameter in [] sind optional und können weggelassen werden.*
 
