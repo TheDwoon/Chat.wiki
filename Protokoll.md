@@ -24,7 +24,7 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 | 1 | `<timestamp>` | PING |
 | 2 | `<timestamp>` | PONG |
 
-### Client -> Server
+### Client --> Server
 
 | ID | Arguments | Name |
 |:--:|:---------:|:----:|
@@ -35,7 +35,7 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 | -- | `<conversation> <data>` | FILE |
 | -- | `<conversation> <text>` | MESSAGE |
 
-### Client <- Server
+### Client <-- Server
 
 | ID | Arguments | Name |
 |:--:|:---------:|:----:|
