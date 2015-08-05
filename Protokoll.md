@@ -23,6 +23,16 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 
 *Parameter in [] sind optional und können weggelassen werden.*
 
+### Bereiche 
+
+| Bereich | Verwendung |
+|:-------:|:-----------|
+| [0, 100) | Server |
+| [100, 150) | Nutzer - Client |
+| [150, 200) | Nutzer - Server
+| [200, 250) | Konversation - Client |
+| [250, 300) | Konverstaion - Server |
+
 ### Client <-> Server
 
 | ID | Parameter | Name |
@@ -34,29 +44,38 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 
 | ID | Parameter | Name |
 |:--:|:---------:|:----:|
-| 10 | `<user> <nick> <password>` | AUTH |
-| 11 | `<nick>` | RENAME |
-| -- |  | REQ_CONVERSATIONS |
-| -- | `<conversation> [<password>]` | JOIN |
-| -- | `<conversation> <conversation_name> [<password>]` | CREATE |
-| -- | `<conversation>` | DELETE |
-| -- | `<conversation> <user>` | INVITE |
-| -- | `<conversation> <text>` | ACTION |
-| -- | `<conversation> <image>` | IMAGE |
-| -- | `<conversation> <data>` | FILE |
-| -- | `<conversation> <text>` | MESSAGE |
+| 100 | `<user> <nick> <password>` | AUTH |
+| 101 | `<nick>` | RENAME |
+| 102 | `<user>` | REQ_PROFILE |
+|  |  |  |
+| 200 |  | REQ_CONVERSATIONS |
+| 201 | `<conversation>` | REQ_CONVERSATION_INFO |
+|  |  |  |
+| 202 | `<conversation> [<password>]` | JOIN |
+| 203 | `<conversation> <conversation_name> [<password>]` | CREATE |
+| 204 | `<conversation>` | DELETE |
+| 205 | `<conversation>` | PART |
+| 206 | `<conversation> <user>` | INVITE |
+|  |  |  |
+| 220 | `<conversation> <text>` | ACTION |
+| 221 | `<conversation> <image>` | IMAGE |
+| 222 | `<conversation> <data>` | FILE |
+| 223 | `<conversation> <text>` | MESSAGE |
 
 ### Client <-- Server
 
 | ID | Parameter | Name |
 |:--:|:---------:|:----:|
-| -- | `[<reason>]` | KICK |
-| -- | `<user> <nick>` | RENAME |
-| -- | `<conversation> <conversation_name>` | CONVERSATION_PUBLISH |
-| -- | `<conversation> <user> <nick>` | CONVERSATION_JOIN |
-| -- | `<conversation> <user> <nick>` | CONVERSATION_PART |
-| -- | `<conversation> <text>` | NOTIFICATION |
-| -- | `<conversation> <user> <nick> <text>` | ACTION |
-| -- | `<conversation> <user> <nick> <image>` | IMAGE |
-| -- | `<conversation> <user> <nick> <data>` | FILE |
-| -- | `<conversation> <user> <nick> <text>`| MESSAGE |
+| 199 | `[<reason>]` | KICK |
+| 151 | `<user> <nick>` | RENAME |
+| 152 | `<user> <nick> <image>` | USER_PROFILE | 
+|  |  |  |
+| 251 | `<conversation> <conversation_name>` | CONVERSATION_PUBLISH |
+| 252 | `<conversation> <user> <nick>` | CONVERSATION_JOIN |
+| 255 | `<conversation> <user> <nick>` | CONVERSATION_PART |
+|  |  |  |
+| 270 | `<conversation> <user> <nick> <timestamp> <text>` | ACTION |
+| 271 | `<conversation> <user> <nick> <timestamp> <image>` | IMAGE |
+| 272 | `<conversation> <user> <nick> <timestamp> <data>` | FILE |
+| 273 | `<conversation> <user> <nick> <timestamp> <text>`| MESSAGE |
+| 274 | `<conversation> <timestamp> <text>` | NOTIFICATION |
