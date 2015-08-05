@@ -50,6 +50,7 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 
 | ID | Parameter | Name |
 |:--:|:---------:|:----:|
+| -- | `[<reason>]` | KICK |
 | -- | `<user> <nick>` | RENAME |
 | -- | `<conversation> <conversation_name>` | CONVERSATION_PUBLISH |
 | -- | `<conversation> <user> <nick>` | CONVERSATION_JOIN |
