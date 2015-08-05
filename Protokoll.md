@@ -50,12 +50,13 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 |  |  |  |
 | 200 |  | REQ_CONVERSATIONS |
 | 201 | `<conversation>` | REQ_CONVERSATION_INFO |
+| 202 | `<conversation> <messagecount>` | REQ_MESSAGES |
 |  |  |  |
-| 202 | `<conversation> [<password>]` | JOIN |
-| 203 | `<conversation> <conversation_name> [<password>]` | CREATE |
-| 204 | `<conversation>` | DELETE |
-| 205 | `<conversation>` | PART |
-| 206 | `<conversation> <user>` | INVITE |
+| 212 | `<conversation> <conversation_name> [<password>]` | CREATE |
+| 213 | `<conversation> [<password>]` | JOIN |
+| 214 | `<conversation>` | DELETE |
+| 215 | `<conversation>` | PART |
+| 216 | `<conversation> <user>` | INVITE |
 |  |  |  |
 | 220 | `<conversation> <text>` | ACTION |
 | 221 | `<conversation> <image>` | IMAGE |
@@ -70,9 +71,9 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 | 151 | `<user> <nick>` | RENAME |
 | 152 | `<user> <nick> <image>` | USER_PROFILE | 
 |  |  |  |
-| 251 | `<conversation> <conversation_name>` | CONVERSATION_PUBLISH |
-| 252 | `<conversation> <user> <nick>` | CONVERSATION_JOIN |
-| 255 | `<conversation> <user> <nick>` | CONVERSATION_PART |
+| 262 | `<conversation> <conversation_name>` | CONVERSATION_PUBLISH |
+| 263 | `<conversation> <user> <nick>` | CONVERSATION_JOIN |
+| 265 | `<conversation> <user> <nick>` | CONVERSATION_PART |
 |  |  |  |
 | 270 | `<conversation> <user> <nick> <timestamp> <text>` | ACTION |
 | 271 | `<conversation> <user> <nick> <timestamp> <image>` | IMAGE |
