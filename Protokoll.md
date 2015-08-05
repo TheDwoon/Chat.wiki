@@ -31,7 +31,7 @@ Die ID des Paketes wird ausschließlich zur Identifikation benutzt. Sie wird ver
 | [100, 150) | Nutzer - Client |
 | [150, 200) | Nutzer - Server
 | [200, 250) | Konversation - Client |
-| [250, 300) | Konverstaion - Server |
+| [250, 300) | Konversation - Server |
 
 ### Client <-> Server
 
